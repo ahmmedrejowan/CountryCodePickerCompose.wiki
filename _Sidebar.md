@@ -5,4 +5,3 @@
 * ### [CountryPickerDialog](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryPickerDialog)
 * ### [CountryPickerBottomSheet](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryPickerBottomSheet)
 * ### [Utils](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/Utils)
-* ### [Others](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/Others)
