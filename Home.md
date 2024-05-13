@@ -11,4 +11,3 @@ Pick a topic to get started:
 - [CountryPickerDialog](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryPickerDialog) - Usage of `CountryPickerDialog` (Picker with Seach).
 - [CountryPickerBottomSheet](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryPickerBottomSheet) - Usage of `CountryPickerBottomSheet` (Picker with Seach).
 - [Utils](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/Utils) - Utility functions and classes.
-- [Others](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/Others) - Other customizations.
