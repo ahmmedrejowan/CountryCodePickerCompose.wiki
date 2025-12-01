@@ -1,7 +1,0 @@
-* ### [Home](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki)
-* ### [Setup](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/Setup)
-* ### [CountryCodePicker](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryCodePicker)
-* ### [CountryCodePickerTextField](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryCodePickerTextField)
-* ### [CountryPickerDialog](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryPickerDialog)
-* ### [CountryPickerBottomSheet](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/CountryPickerBottomSheet)
-* ### [Utils](https://github.com/ahmmedrejowan/CountryCodePickerCompose/wiki/Utils)
